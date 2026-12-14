@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clips Edit"
+  short_description: "Edit cinematic Reels with smooth animated captions"
+  default_prompt: "Use $clips-edit to turn my footage into a square-framed vertical Reel with animated dialogue captions."

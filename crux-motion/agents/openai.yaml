@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crux Motion"
+  short_description: "Create narrated animated Shorts with 3D scenes and maps"
+  default_prompt: "Use $crux-motion to build an original animated YouTube Short on my topic."
